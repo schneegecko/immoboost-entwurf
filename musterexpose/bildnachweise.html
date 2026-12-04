@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ImmoBoost: Bildnachweise</title>
+    
+    
+    <link rel="icon" href="static/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="static/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="static/fonts/nunito-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="static/stil.css?v=10" />
+    <script src="static/app.js?v=10" defer></script>
+  </head>
+  <body class="nuechtern"><div style="background:#093d4b;color:#fbf5ec;font:600 14px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center">Statische Kopie des Musterexposés aus ImmoBoost 0.9.0 (Building Challenge 5, Gruppe 3). Erfundenes Beispielhaus, alle Bilder KI-erzeugt. Knöpfe und Menü führen hier nicht weiter.</div>
+    <header class="kopf">
+      <div class="rahmen">
+        <a class="marke" href="../" aria-label="ImmoBoost, zur Startseite">
+          <img src="static/logo.svg?v=10" alt="ImmoBoost" width="167" height="30" />
+        </a>
+        <span class="kopf-zusatz">Arbeitsbereich der Demo</span>
+      </div>
+    </header>
+    <main class="blatt textseite"><section class="held"><h1>Bildnachweise und Schriften</h1></section><p>Stand 03.12.2026 (0.9.0: Bilder des Musterexposés und Logo ergänzt). Diese Datei zeigt die Demo auch als Seite unter <code>/bildnachweise</code>.</p><h2>Fotos von Pixabay</h2><p>Diese Fotos stammen von Pixabay und stehen unter der Pixabay-Inhaltslizenz (pixabay.com/de/service/license-summary). Die Nummer ist die Bild-Nummer bei Pixabay. Die Dateien im Projekt sind verkleinerte Kopien.</p><ul><li><strong>Klinkerhaus mit Wintergarten bei Sonne</strong>, Startseite (<code>src/public/img/haus-nachher.jpg</code>): Pixabay 794364</li></ul><p>Bis 0.8.2 zeigte das Musterexposé zwei weitere Pixabay-Fotos (699978 und 2155376). Seit 0.9.0 sind sie nicht mehr im Projekt.</p><h2>KI-erzeugte Bilder des Musterexposés (0.9.0)</h2><p>Diese 14 Bilder sind <strong>KI-erzeugt</strong>. Sie entstanden am 03.12.2026 über Higgsfield mit Nano Banana Pro (<code>nano_banana_pro</code>, Google) in 2K und liegen verkleinert in <code>demo/bilder/</code>. Das Haus gibt es nicht. Kosten: 28 Credits für 14 Erzeugungen, keine verworfen. Higgsfield meldete das Modell im Status als <code>nano_banana_2</code>.</p><ul><li><strong>Straßenansicht bei Tag</strong> (<code>muster-aussen.jpg</code>), frei erzeugt. <strong>Straßenansicht am Abend</strong> (<code>muster-abend.jpg</code>, Titelbild) und <strong>Gartenseite</strong> (<code>muster-garten.jpg</code>): erzeugt mit der Straßenansicht als Vorlage.</li><li><strong>Bad</strong> (<code>muster-bad.jpg</code>), frei erzeugt.</li><li><strong>Vier leere Räume, „Ist“</strong> (<code>muster-wohnen-ist.jpg</code>, <code>muster-kueche-ist.jpg</code>, <code>muster-schlafen-ist.jpg</code>, <code>muster-kind-ist.jpg</code>): frei erzeugt, danach auf diesem Rechner nur aufgehellt (<code>src/bild/aufhellen.ts</code>).</li><li><strong>Dieselben vier Räume eingerichtet, „Soll“</strong> (<code>muster-…-soll.jpg</code>): erzeugt mit dem leeren Raum als Vorlage. Auf der Seite mit dem Vermerk „Einrichtungsvorschlag, mit KI erstellt“.</li><li><strong>Zwei möblierte Grundriss-Ansichten</strong> (<code>muster-grundriss-eg-3d.jpg</code>, <code>muster-grundriss-dg-3d.jpg</code>): erzeugt mit den gezeichneten Grundrissen als Vorlage.</li></ul><p><strong>Selbst gezeichnet, ohne KI:</strong> die zwei Grundrisse (<code>muster-grundriss-eg.svg</code>, <code>muster-grundriss-dg.svg</code>) und alle Symbole der Seiten (<code>src/views/symbole.tsx</code>).</p><h2>Logo</h2><p>Das Logo (<code>src/public/logo.svg</code>, <code>logo-hell.svg</code>, <code>favicon.svg</code>) ist auf diesem Rechner aus der Vorlage des Teams nachgezeichnet (<code>ImmoBoost-Logo mit terrakottafarbenem Pfeil.png</code>), ohne fremden Dienst. Farben aus der Vorlage gemessen: Petrol <code>#093d4b</code>, Terrakotta <code>#a84b25</code>.</p><h2>Erzeugte Beispielbilder</h2><p>Diese Bilder sind keine echten Fotos. Sie wurden aus Pixabay 794364 mit Google Gemini (<code>gemini-nano-banana-2.1</code>) erzeugt: dasselbe Haus, derselbe Winkel, so fotografiert, wie Laien es oft tun. Sie dienen nur als Beispiel.</p><ul><li><strong>Klinkerhaus bei grauem Himmel, Mülltonne im Vordergrund</strong>: Bild 1 der Beispiel-Anzeige (<code>demo/bilder/01-aussen.jpg</code>) und „vorher“ auf der Startseite (<code>src/public/img/haus-vorher.jpg</code>)</li><li><strong>Fast dieselbe Aufnahme noch einmal</strong>: Bild 2 der Beispiel-Anzeige (<code>demo/bilder/02-aussen-zweite.jpg</code>). Die Vorlage <code>haus-amateur-variante1.jpg</code> steht nicht eigens in den Nachweisen der Homepage-Entwürfe. Nach Dateiname und Inhalt ist sie eine zweite Fassung desselben erzeugten Bildes.</li></ul><h2>KI-erzeugte Bilder der Bildwerkstatt</h2><p>Diese acht Bilder sind <strong>KI-erzeugt</strong>. Sie entstanden am 03.12.2026 über Higgsfield nach <code>docs/bildwerkstatt.md</code>, alle mit dem Modell Seedream 5.5 (<code>seedream_5_5</code>, Bytedance) in 2K, und liegen verkleinert auf 1.600 px in <code>demo/bildwerkstatt/</code>. Die Demo lädt sie in der Bildwerkstatt der Beispiel-Anzeige (<code>demo/bildwerkstatt/bilder.json</code>).</p><ul><li><strong>Foto 1 der Beispiel-Anzeige, aufgewertet</strong> (<code>foto-1-aufgewertet.jpg</code>): KI-erzeugt aus <code>demo/bilder/01-aussen.jpg</code>, das selbst ein erzeugtes Beispielbild ist. Geändert: Himmel, Licht, Mülltonne entfernt. Die Fassade wirkt wärmer als in der Vorlage. Im Dossier mit dem Vermerk „KI-aufgewertet“.</li><li><strong>Sieben Beispielbilder für den Foto-Leitfaden</strong>, frei erzeugt, ohne Vorlage: Wohnzimmer, Küche, Bad, Schlafzimmer, Garten, Terrasse, Garage (<code>vorlage-&lt;motiv&gt;.jpg</code>). Im Dossier mit dem Vermerk „Beispielbild, kein Foto Ihres Hauses“. Sie gehen nie in die Galerie.</li></ul><p><strong>Vergleich der Modelle am 03.12.2026, an Foto 1:</strong> Seedream 5.5 hielt Dach, Fenster, Wintergarten, Hecke und Pfähle wie in der Vorlage. Nano Banana Pro (<code>nano_banana_pro</code>, Google) machte die Hecke höher und dichter, ergänzte einen Pfahl und färbte die Dachfläche fleckig: verworfen, nicht eingelesen. Ein Vergleich an einem Foto ist kein Urteil über die Modelle. Verworfen wurden außerdem zwei erste Fassungen der Beispielbilder (Schlafzimmer mit angeschnittenem Bett, Garten mit Hund).</p><p><strong>Kosten der Runde:</strong> 17 Credits für 11 Erzeugungen (1 × Nano Banana Pro zu 2 Credits, 10 × Seedream 5.5 zu 1,5 Credits). 8 Ergebnisse liegen im Repo, 3 sind verworfen.</p><p>Die Beispiel-Anzeige und das Musterexposé sind erfunden. Kein Bild zeigt ein Haus, das zum Verkauf steht.</p><h2>Herkunft im Repo</h2><p>Die Vorlagen liegen unverändert in <code>HomePage-Mockups/assets/img/</code>, ihre Nachweise in <code>HomePage-Mockups/credits.html</code>. <code>npm run demo:bilder</code> erzeugt daraus die Kopien dieses Projekts.</p><h2>Schriften</h2><p>Alle drei Schriften stehen unter der SIL Open Font License, Version 1.1. Sie liegen als <code>woff2</code> in <code>src/public/fonts/</code> und werden vom eigenen Server geladen, nicht von einem fremden. In den PDFs sind Fraunces und Nunito Sans eingebettet.</p><ul><li><strong>Fraunces</strong> (Überschriften, Preise): Copyright 2018 The Fraunces Project Authors, github.com/undercasetype/Fraunces</li><li><strong>Nunito Sans</strong> (Text): Copyright 2016 The Nunito Sans Project Authors, github.com/Fonthausen/NunitoSans</li><li><strong>Caveat</strong> (Handschrift, als Dachzeile der Kundenseiten und an den Fotokarten der Startseite): Copyright 2014 The Caveat Project Authors, github.com/googlefonts/caveat</li></ul><p>Die Lizenz erlaubt Nutzung, Einbettung und Weitergabe, auch gewerblich. Die Schriften dürfen nicht einzeln verkauft werden. Lizenztext: openfontlicense.org. Nachgesehen am 03.12.2026 in den Dateien <code>OFL.txt</code> der drei Projekte.</p><p class="zurueck"><a href="../">Zur Startseite</a></p></main>
+    <div class="warte" role="status" aria-live="polite">
+      <div class="warte-kreis" aria-hidden="true"></div>
+      <p>Einen Moment bitte …</p>
+      <p class="klein">Das dauert bis zu einer Minute.</p>
+    </div>
+    <footer class="fuss">
+      <div class="rahmen">
+        <div>
+          <img class="fuss-logo" src="static/logo-hell.svg?v=10" alt="ImmoBoost" width="145" height="26" />
+          <p>Bessere Anzeige, keine Verkaufsgarantie. Keine Rechtsberatung, kein Wertgutachten.</p>
+          <p>ImmoBoost ist ein unabhängiger Dienst und gehört nicht zu Kleinanzeigen.</p>
+          <p>Demo für die Building Challenge #5. Keine echte Zahlung, kein echter Versand.</p>
+        </div>
+        <nav class="fuss-nav" aria-label="Demo und Nachweise">
+          <a href="#">Demo-Postfach</a>
+          <a href="#">Anmelden für Makler und Prüfer</a>
+          <a href="bildnachweise.html">Bildnachweise</a>
+        </nav>
+        <p class="fuss-version">
+          <a href="#" title="Versionen und Änderungen">v0.9.0 · lokal · 03.12.2026</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

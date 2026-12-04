@@ -17,3 +17,9 @@ Ansehen: https://schneegecko.github.io/immoboost-entwurf/
 - Das "Vorher"-Foto ist kein echtes Foto. Es wurde aus dem Pixabay-Bild mit einem Bildgenerator (Google Gemini) erzeugt.
 - Schriften: Fraunces, Nunito Sans, Caveat, jeweils unter der SIL Open Font License 1.1.
 - ImmoBoost ist ein unabhängiges Projekt und gehört nicht zu Kleinanzeigen.
+
+## Musterexposé
+
+Statische Kopie des Musterexposés aus ImmoBoost 0.9.0: https://schneegecko.github.io/immoboost-entwurf/musterexpose/
+
+Erfundenes Beispielhaus, alle Bilder KI-erzeugt (Nachweise auf der Seite). Knöpfe und Menü führen dort nicht weiter.
